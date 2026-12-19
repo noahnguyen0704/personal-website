@@ -34,18 +34,15 @@ I’m always keen to learn, take on new challenges, and connect with people who 
 
 * Statistical modelling and applied statistics
 * Data science and data analytics
-* Machine learning and computational methods
-* Software development and programming
 * Applying mathematical and statistical methods to real-world problems
-* Exploring new technologies and continuous learning
 
 ## Skills
 
 * Programming: R (tidyverse, ggplot2, dplyr), Python (NumPy, pandas, Matplotlib, scikit-learn), SQL (PostgreSQL, MySQL)
-* Statistical Analysis: Statistical modelling, regression analysis, hypothesis testing, Bayesian statistics, data exploration
-* Data Visualisation: ggplot2, Matplotlib, Tableau, Power BI
+* Statistical Analysis: Statistical modelling, regression analysis, hypothesis testing, Bayesian statistics
+* Data Visualisation: ggplot2, Matplotlib
 * Development Tools: Git, GitHub, RStudio, VS Code, Quarto
-* Data Management: Data cleaning, data manipulation, querying, and relational databases
+* Data Management: Data cleaning, data manipulation, querying, relational databases, and data wrangling
 
 ## Get in touch
 
