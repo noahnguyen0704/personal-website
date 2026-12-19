@@ -1,6 +1,6 @@
 ---
-title: "Your Name"
-subtitle: "Student · Developer · Lifelong learner"
+title: "Khanh Nam (Noah) Nguyen"
+subtitle: "Student · (Aspired to be) Statistician · Lifelong learner"
 image: images/profile.svg
 about:
   template: trestles
@@ -9,13 +9,13 @@ about:
   links:
     - icon: github
       text: GitHub
-      href: https://github.com/your-username
+      href: https://github.com/noahnguyen0704
     - icon: linkedin
       text: LinkedIn
-      href: https://www.linkedin.com/in/your-username
+      href: https://www.linkedin.com/in/khanh-nam-noah-nguyen-218186146/
     - icon: envelope
       text: Email
-      href: mailto:you@example.com
+      href: noahnguyen0704@gmail.com
     - icon: file-earmark-person
       text: CV
       href: cv.pdf
@@ -23,22 +23,30 @@ about:
 
 ## About me
 
-Hi! I'm **Your Name**. Write two or three sentences here about who you are, what you
-study or work on, and what you're excited about. Keep it friendly and specific.
+Hi! I’m **Khanh Nam (Noah) Nguyen**, a third-year Bachelor of Statistics student at the Australian National University (ANU).
+
+I’m interested in statistical modelling, data analytics, and applying statistical methods to real-world problems. Through my studies, internships, and projects, I’ve enjoyed exploring how statistical techniques can be used to solve practical problems, generate meaningful insights, and support better decision-making.
+
+I’m always keen to learn, take on new challenges, and connect with people who share similar interests.
 
 ## Interests
 
-- Software engineering & web development
-- Data science and machine learning
-- Something you enjoy outside of work
+* Statistical modelling and applied statistics
+* Data science and data analytics
+* Machine learning and computational methods
+* Software development and programming
+* Applying mathematical and statistical methods to real-world problems
+* Exploring new technologies and continuous learning
 
 ## Skills
 
-**Languages:** Python, JavaScript/TypeScript, C++, SQL  
-**Tools:** Git, Docker, Linux, Quarto  
-**Spoken:** English, Vietnamese
+* Programming: R (tidyverse, ggplot2, dplyr), Python (NumPy, pandas, Matplotlib, scikit-learn), SQL (PostgreSQL, MySQL)
+* Statistical Analysis: Statistical modelling, regression analysis, hypothesis testing, Bayesian statistics, data exploration
+* Data Visualisation: ggplot2, Matplotlib, Tableau, Power BI
+* Development Tools: Git, GitHub, RStudio, VS Code, Quarto
+* Data Management: Data cleaning, data manipulation, querying, and relational databases
 
 ## Get in touch
 
-The best way to reach me is by [email](mailto:you@example.com). See my
+The best way to reach me is by [email](mailto:noahnguyen0704@gmail.com). See my
 [projects](projects.qmd), [education](education.qmd) and [experience](experience.qmd).
