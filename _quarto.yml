@@ -3,13 +3,8 @@ project:
   output-dir: _site
 
 website:
-<<<<<<< HEAD
-  title: "Your Name"
-  site-url: "https://noahnguyen0704.github.io/personal-website"
-=======
   title: "Khanh Nam Nguyen"
-  site-url: "https://your-username.github.io"
->>>>>>> 2241cc6 (Small change)
+  site-url: "https://noahnguyen0704.github.io/personal-website"
   description: "Personal website: about me, projects, education and experience."
   page-navigation: false
   back-to-top-navigation: true
