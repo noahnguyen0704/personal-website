@@ -30,3 +30,8 @@ categories, image) and body. It appears on the Projects page automatically.
 ```bash
 quarto publish gh-pages
 ```
+
+## Full manual
+
+See [`_GUIDE.md`](_GUIDE.md) for the complete workflow: editing every page, Git,
+merge conflicts, undoing mistakes, publishing and troubleshooting.
