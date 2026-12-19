@@ -2,6 +2,7 @@
 title: "Khanh Nam (Noah) Nguyen"
 subtitle: "Student · (Aspired to be) Statistician · Lifelong learner"
 image: images/profile.svg
+page-layout: full
 about:
   template: trestles
   image-shape: round
