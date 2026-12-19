@@ -20,16 +20,16 @@ website:
         href: experience.qmd
     right:
       - icon: github
-        href: https://github.com/your-username
+        href: https://github.com/noahnguyen0704
         aria-label: GitHub
       - icon: linkedin
-        href: https://www.linkedin.com/in/your-username
+        href: https://www.linkedin.com/in/khanh-nam-noah-nguyen-218186146/
         aria-label: LinkedIn
       - icon: envelope
-        href: mailto:you@example.com
+        href: mailto:noahnguyen0704@gmail.com
         aria-label: Email
   page-footer:
-    left: "© 2026 Your Name"
+    left: "© 2026 Khanh Nam (Noah) Nguyen"
     right: "Built with [Quarto](https://quarto.org)"
 
 format:

@@ -16,7 +16,7 @@ about:
       href: https://www.linkedin.com/in/khanh-nam-noah-nguyen-218186146/
     - icon: envelope
       text: Email
-      href: noahnguyen0704@gmail.com
+      href: mailto:noahnguyen0704@gmail.com
     - icon: file-earmark-person
       text: CV
       href: cv.pdf
