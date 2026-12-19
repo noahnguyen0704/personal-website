@@ -1,5 +1,26 @@
 [
   {
+    "objectID": "education.html",
+    "href": "education.html",
+    "title": "Education",
+    "section": "",
+    "text": "2023 – 2027 (expected)\n\n\nUniversity Name · City, Country\n\nGPA: 3.8 / 4.0\nRelevant coursework: Data Structures, Algorithms, Databases, Machine Learning\nThesis / capstone: Title of your project\n\n\n\n\n2020 – 2023\n\n\nHigh School Name · City, Country\n\nSpecialized class / major\nAwards: e.g. provincial olympiad prize"
+  },
+  {
+    "objectID": "education.html#certifications",
+    "href": "education.html#certifications",
+    "title": "Education",
+    "section": "Certifications",
+    "text": "Certifications\n\n\n\nCertificate\nIssuer\nYear\n\n\n\n\nCertificate name\nIssuing organization\n2025\n\n\nIELTS 7.5\nBritish Council\n2024"
+  },
+  {
+    "objectID": "education.html#honors-awards",
+    "href": "education.html#honors-awards",
+    "title": "Education",
+    "section": "Honors & Awards",
+    "text": "Honors & Awards\n\nAward name — Organization, 2025\nScholarship name — University, 2024"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Khanh Nam (Noah) Nguyen",
@@ -18,14 +39,14 @@
     "href": "index.html#interests",
     "title": "Khanh Nam (Noah) Nguyen",
     "section": "Interests",
-    "text": "Interests\n\nStatistical modelling and applied statistics\nData science and data analytics\nMachine learning and computational methods\nSoftware development and programming\nApplying mathematical and statistical methods to real-world problems\nExploring new technologies and continuous learning"
+    "text": "Interests\n\nStatistical modelling and applied statistics\nData science and data analytics\nApplying mathematical and statistical methods to real-world problems"
   },
   {
     "objectID": "index.html#skills",
     "href": "index.html#skills",
     "title": "Khanh Nam (Noah) Nguyen",
     "section": "Skills",
-    "text": "Skills\n\nProgramming: R (tidyverse, ggplot2, dplyr), Python (NumPy, pandas, Matplotlib, scikit-learn), SQL (PostgreSQL, MySQL)\nStatistical Analysis: Statistical modelling, regression analysis, hypothesis testing, Bayesian statistics, data exploration\nData Visualisation: ggplot2, Matplotlib, Tableau, Power BI\nDevelopment Tools: Git, GitHub, RStudio, VS Code, Quarto\nData Management: Data cleaning, data manipulation, querying, and relational databases"
+    "text": "Skills\n\nProgramming: R (tidyverse, ggplot2, dplyr), Python (NumPy, pandas, Matplotlib, scikit-learn), SQL (PostgreSQL, MySQL)\nStatistical Analysis: Statistical modelling, regression analysis, hypothesis testing, Bayesian statistics\nData Visualisation: ggplot2, Matplotlib\nDevelopment Tools: Git, GitHub, RStudio, VS Code, Quarto\nData Management: Data cleaning, data manipulation, querying, relational databases, and data wrangling"
   },
   {
     "objectID": "index.html#get-in-touch",
@@ -33,48 +54,6 @@
     "title": "Khanh Nam (Noah) Nguyen",
     "section": "Get in touch",
     "text": "Get in touch\nThe best way to reach me is by email. See my projects, education and experience."
-  },
-  {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "Personal Website\n\n\n\nQuarto\n\nWeb\n\n\n\nThis site, built with Quarto and deployed to GitHub Pages.\n\n\n\nDec 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nData Dashboard\n\n\n\nPython\n\nData\n\n\n\nAn interactive dashboard exploring a public dataset.\n\n\n\nJun 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nML Classifier\n\n\n\nPython\n\nML\n\n\n\nA machine-learning model that classifies images.\n\n\n\nNov 2025\n\n\n\n\n\n\nNo matching items\n Back to top"
-  },
-  {
-    "objectID": "projects/data-dashboard.html",
-    "href": "projects/data-dashboard.html",
-    "title": "Data Dashboard",
-    "section": "",
-    "text": "Describe the problem this project solves and why it matters."
-  },
-  {
-    "objectID": "projects/data-dashboard.html#overview",
-    "href": "projects/data-dashboard.html#overview",
-    "title": "Data Dashboard",
-    "section": "",
-    "text": "Describe the problem this project solves and why it matters."
-  },
-  {
-    "objectID": "projects/data-dashboard.html#what-i-did",
-    "href": "projects/data-dashboard.html#what-i-did",
-    "title": "Data Dashboard",
-    "section": "What I did",
-    "text": "What I did\n\nKey feature or contribution\nTechnical challenge and how you solved it\nResult or impact (numbers help!)"
-  },
-  {
-    "objectID": "projects/data-dashboard.html#tech-stack",
-    "href": "projects/data-dashboard.html#tech-stack",
-    "title": "Data Dashboard",
-    "section": "Tech stack",
-    "text": "Tech stack\nPython, pandas, Plotly"
-  },
-  {
-    "objectID": "projects/data-dashboard.html#links",
-    "href": "projects/data-dashboard.html#links",
-    "title": "Data Dashboard",
-    "section": "Links",
-    "text": "Links\nSource code · Live demo"
   },
   {
     "objectID": "projects/ml-classifier.html",
@@ -108,6 +87,41 @@
     "objectID": "projects/ml-classifier.html#links",
     "href": "projects/ml-classifier.html#links",
     "title": "ML Classifier",
+    "section": "Links",
+    "text": "Links\nSource code · Live demo"
+  },
+  {
+    "objectID": "projects/data-dashboard.html",
+    "href": "projects/data-dashboard.html",
+    "title": "Data Dashboard",
+    "section": "",
+    "text": "Describe the problem this project solves and why it matters."
+  },
+  {
+    "objectID": "projects/data-dashboard.html#overview",
+    "href": "projects/data-dashboard.html#overview",
+    "title": "Data Dashboard",
+    "section": "",
+    "text": "Describe the problem this project solves and why it matters."
+  },
+  {
+    "objectID": "projects/data-dashboard.html#what-i-did",
+    "href": "projects/data-dashboard.html#what-i-did",
+    "title": "Data Dashboard",
+    "section": "What I did",
+    "text": "What I did\n\nKey feature or contribution\nTechnical challenge and how you solved it\nResult or impact (numbers help!)"
+  },
+  {
+    "objectID": "projects/data-dashboard.html#tech-stack",
+    "href": "projects/data-dashboard.html#tech-stack",
+    "title": "Data Dashboard",
+    "section": "Tech stack",
+    "text": "Tech stack\nPython, pandas, Plotly"
+  },
+  {
+    "objectID": "projects/data-dashboard.html#links",
+    "href": "projects/data-dashboard.html#links",
+    "title": "Data Dashboard",
     "section": "Links",
     "text": "Links\nSource code · Live demo"
   },
@@ -147,31 +161,17 @@
     "text": "Links\nSource code · Live demo"
   },
   {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Personal Website\n\n\n\nQuarto\n\nWeb\n\n\n\nThis site, built with Quarto and deployed to GitHub Pages.\n\n\n\nDec 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nData Dashboard\n\n\n\nPython\n\nData\n\n\n\nAn interactive dashboard exploring a public dataset.\n\n\n\nJun 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nML Classifier\n\n\n\nPython\n\nML\n\n\n\nA machine-learning model that classifies images.\n\n\n\nNov 2025\n\n\n\n\n\n\nNo matching items\n Back to top"
+  },
+  {
     "objectID": "experience.html",
     "href": "experience.html",
     "title": "Experience",
     "section": "",
     "text": "Jun 2026 – Present\n\nSoftware Engineering Intern\nCompany Name · City / Remote\n\nBuilt a feature that did X, improving Y by Z%\nCollaborated with a team of N engineers using Agile\nWrote tests and documentation\n\nPython React PostgreSQL\n\n\n\nSep 2025 – May 2026\n\nResearch Assistant\nUniversity Lab Name · City\n\nInvestigated a research question about X\nRan experiments and analyzed results\nCo-authored a paper / poster\n\nPyTorch Data analysis\n\n\n\n2024 – 2025\n\nClub Lead / Volunteer\nOrganization Name\n\nOrganized events for 100+ members\nMentored new members\n\nLeadership Communication\n\n\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "education.html",
-    "href": "education.html",
-    "title": "Education",
-    "section": "",
-    "text": "2023 – 2027 (expected)\n\n\nUniversity Name · City, Country\n\nGPA: 3.8 / 4.0\nRelevant coursework: Data Structures, Algorithms, Databases, Machine Learning\nThesis / capstone: Title of your project\n\n\n\n\n2020 – 2023\n\n\nHigh School Name · City, Country\n\nSpecialized class / major\nAwards: e.g. provincial olympiad prize"
-  },
-  {
-    "objectID": "education.html#certifications",
-    "href": "education.html#certifications",
-    "title": "Education",
-    "section": "Certifications",
-    "text": "Certifications\n\n\n\nCertificate\nIssuer\nYear\n\n\n\n\nCertificate name\nIssuing organization\n2025\n\n\nIELTS 7.5\nBritish Council\n2024"
-  },
-  {
-    "objectID": "education.html#honors-awards",
-    "href": "education.html#honors-awards",
-    "title": "Education",
-    "section": "Honors & Awards",
-    "text": "Honors & Awards\n\nAward name — Organization, 2025\nScholarship name — University, 2024"
   }
 ]
