@@ -1,0 +1,10 @@
+[
+  {
+    "listing": "/projects.html",
+    "items": [
+      "/projects/personal-website.html",
+      "/projects/data-dashboard.html",
+      "/projects/ml-classifier.html"
+    ]
+  }
+]
