@@ -47,6 +47,3 @@ title: "Education"
 
 | Certificate | Issuer | Year |
 |---|---|---|
-| IELTS Academic – Overall 7.5 | British Council | 2024 |
-| Xero Advisor Certification | Xero | 2026 |
-| Xero Payroll Certification | Xero | 2026 |
