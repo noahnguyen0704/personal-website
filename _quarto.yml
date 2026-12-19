@@ -1,0 +1,41 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Your Name"
+  site-url: "https://your-username.github.io"
+  description: "Personal website: about me, projects, education and experience."
+  page-navigation: false
+  back-to-top-navigation: true
+  navbar:
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Projects
+        href: projects.qmd
+      - text: Education
+        href: education.qmd
+      - text: Experience
+        href: experience.qmd
+    right:
+      - icon: github
+        href: https://github.com/your-username
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/your-username
+        aria-label: LinkedIn
+      - icon: envelope
+        href: mailto:you@example.com
+        aria-label: Email
+  page-footer:
+    left: "© 2026 Your Name"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+      dark: [darkly, styles.scss]
+    toc: false
+    smooth-scroll: true

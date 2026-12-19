@@ -1,0 +1,42 @@
+---
+title: "Education"
+---
+
+::: {.timeline}
+
+::: {.timeline-item}
+[2023 – 2027 (expected)]{.date}
+
+### B.Sc. in Computer Science
+
+[University Name · City, Country]{.meta}
+
+- GPA: 3.8 / 4.0
+- Relevant coursework: Data Structures, Algorithms, Databases, Machine Learning
+- Thesis / capstone: *Title of your project*
+:::
+
+::: {.timeline-item}
+[2020 – 2023]{.date}
+
+### High School Diploma
+
+[High School Name · City, Country]{.meta}
+
+- Specialized class / major
+- Awards: e.g. provincial olympiad prize
+:::
+
+:::
+
+## Certifications
+
+| Certificate | Issuer | Year |
+|---|---|---|
+| Certificate name | Issuing organization | 2025 |
+| IELTS 7.5 | British Council | 2024 |
+
+## Honors & Awards
+
+- **Award name** — Organization, 2025
+- **Scholarship name** — University, 2024

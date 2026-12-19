@@ -1,0 +1,44 @@
+---
+title: "Your Name"
+subtitle: "Student · Developer · Lifelong learner"
+image: images/profile.svg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/your-username
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/your-username
+    - icon: envelope
+      text: Email
+      href: mailto:you@example.com
+    - icon: file-earmark-person
+      text: CV
+      href: cv.pdf
+---
+
+## About me
+
+Hi! I'm **Your Name**. Write two or three sentences here about who you are, what you
+study or work on, and what you're excited about. Keep it friendly and specific.
+
+## Interests
+
+- Software engineering & web development
+- Data science and machine learning
+- Something you enjoy outside of work
+
+## Skills
+
+**Languages:** Python, JavaScript/TypeScript, C++, SQL  
+**Tools:** Git, Docker, Linux, Quarto  
+**Spoken:** English, Vietnamese
+
+## Get in touch
+
+The best way to reach me is by [email](mailto:you@example.com). See my
+[projects](projects.qmd), [education](education.qmd) and [experience](experience.qmd).

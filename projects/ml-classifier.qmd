@@ -1,0 +1,25 @@
+---
+title: "ML Classifier"
+description: "A machine-learning model that classifies images."
+date: "2025-11-20"
+categories: [Python, ML]
+image: "ml-classifier.svg"
+---
+
+## Overview
+
+Describe the problem this project solves and why it matters.
+
+## What I did
+
+- Key feature or contribution
+- Technical challenge and how you solved it
+- Result or impact (numbers help!)
+
+## Tech stack
+
+Python, PyTorch, scikit-learn
+
+## Links
+
+[Source code](https://github.com/your-username/ml-classifier) · [Live demo](#)

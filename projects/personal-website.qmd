@@ -1,0 +1,25 @@
+---
+title: "Personal Website"
+description: "This site, built with Quarto and deployed to GitHub Pages."
+date: "2026-12-01"
+categories: [Quarto, Web]
+image: "personal-website.svg"
+---
+
+## Overview
+
+Describe the problem this project solves and why it matters.
+
+## What I did
+
+- Key feature or contribution
+- Technical challenge and how you solved it
+- Result or impact (numbers help!)
+
+## Tech stack
+
+Quarto, SCSS, GitHub Pages
+
+## Links
+
+[Source code](https://github.com/your-username/personal-website) · [Live demo](#)

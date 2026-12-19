@@ -1,0 +1,25 @@
+---
+title: "Data Dashboard"
+description: "An interactive dashboard exploring a public dataset."
+date: "2026-06-15"
+categories: [Python, Data]
+image: "data-dashboard.svg"
+---
+
+## Overview
+
+Describe the problem this project solves and why it matters.
+
+## What I did
+
+- Key feature or contribution
+- Technical challenge and how you solved it
+- Result or impact (numbers help!)
+
+## Tech stack
+
+Python, pandas, Plotly
+
+## Links
+
+[Source code](https://github.com/your-username/data-dashboard) · [Live demo](#)

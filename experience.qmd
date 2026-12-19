@@ -1,0 +1,48 @@
+---
+title: "Experience"
+---
+
+::: {.timeline}
+
+::: {.timeline-item}
+[Jun 2026 – Present]{.date}
+
+### Software Engineering Intern
+
+[Company Name · City / Remote]{.meta}
+
+- Built a feature that did X, improving Y by Z%
+- Collaborated with a team of N engineers using Agile
+- Wrote tests and documentation
+
+[Python]{.tag} [React]{.tag} [PostgreSQL]{.tag}
+:::
+
+::: {.timeline-item}
+[Sep 2025 – May 2026]{.date}
+
+### Research Assistant
+
+[University Lab Name · City]{.meta}
+
+- Investigated a research question about X
+- Ran experiments and analyzed results
+- Co-authored a paper / poster
+
+[PyTorch]{.tag} [Data analysis]{.tag}
+:::
+
+::: {.timeline-item}
+[2024 – 2025]{.date}
+
+### Club Lead / Volunteer
+
+[Organization Name]{.meta}
+
+- Organized events for 100+ members
+- Mentored new members
+
+[Leadership]{.tag} [Communication]{.tag}
+:::
+
+:::
