@@ -52,4 +52,4 @@ R (base-R MCMC, `MASS`, `coda`, `ggplot2`, `knitr`), Quarto, LaTeX
 ## Links
 
 [Source code](https://github.com/noahnguyen0704/diabetes-bayesian-analysis) ·
-[Full report (PDF)](https://github.com/noahnguyen0704/diabetes-bayesian-analysis/blob/main/STAT3016-Final-Project.pdf)
+[Full report (PDF)](https://github.com/noahnguyen0704/diabetes-bayesian-analysis/blob/main/outputs/report/STAT3016-Final-Project.pdf)
