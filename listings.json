@@ -3,6 +3,7 @@
     "listing": "/projects.html",
     "items": [
       "/projects/personal-website.html",
+      "/projects/diabetes-bayesian.html",
       "/projects/data-dashboard.html",
       "/projects/ml-classifier.html"
     ]
