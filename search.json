@@ -4,21 +4,21 @@
     "href": "education.html",
     "title": "Education",
     "section": "",
-    "text": "2023 – 2027 (expected)\n\n\nUniversity Name · City, Country\n\nGPA: 3.8 / 4.0\nRelevant coursework: Data Structures, Algorithms, Databases, Machine Learning\nThesis / capstone: Title of your project\n\n\n\n\n2020 – 2023\n\n\nHigh School Name · City, Country\n\nSpecialized class / major\nAwards: e.g. provincial olympiad prize"
+    "text": "2024 – 2027 (Expected)\n\n\nThe Australian National University (ANU) · Canberra, Australia\n\nGPA: 6.9 / 7.0\nRelevant Coursework:\n\nStatistics: Statistical Inference, Bayesian Statistics, Generalised Linear Models, Stochastic Processes, Statistical Learning, Survival Models, Design of Experiments and Surveys\nComputing: Data Wrangling, Relational Databases\n\nAcademic Interests: Statistical Modelling, Applied Statistics, Bayesian Methods and Data Analytics\n\nStatistical Inference Bayesian Statistics GLMs Statistical Learning\n\n\n\n2020 – 2023\n\n\nForeign Language Specialised School · Hanoi, Vietnam\n\nEnglish Specialised Class, with Chinese as a second foreign language\nAward: Valedictorian, Class of 2023"
+  },
+  {
+    "objectID": "education.html#honours-awards",
+    "href": "education.html#honours-awards",
+    "title": "Education",
+    "section": "Honours & Awards",
+    "text": "Honours & Awards\n\nApplied Probability Trust Prize — The Australian National University, 2025\nAwarded for achieving the highest aggregate result in STAT2001 and STAT2008.\nChancellor’s International Scholarship — The Australian National University, 2024\nAwarded upon commencing undergraduate studies at ANU."
   },
   {
     "objectID": "education.html#certifications",
     "href": "education.html#certifications",
     "title": "Education",
     "section": "Certifications",
-    "text": "Certifications\n\n\n\nCertificate\nIssuer\nYear\n\n\n\n\nCertificate name\nIssuing organization\n2025\n\n\nIELTS 7.5\nBritish Council\n2024"
-  },
-  {
-    "objectID": "education.html#honors-awards",
-    "href": "education.html#honors-awards",
-    "title": "Education",
-    "section": "Honors & Awards",
-    "text": "Honors & Awards\n\nAward name — Organization, 2025\nScholarship name — University, 2024"
+    "text": "Certifications\n\n\n\nCertificate\nIssuer\nYear"
   },
   {
     "objectID": "index.html",
