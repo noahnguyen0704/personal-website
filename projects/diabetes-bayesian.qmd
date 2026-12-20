@@ -1,0 +1,55 @@
+---
+title: "Bayesian Analysis of Diabetes Risk Factors"
+description: "Hand-written MCMC samplers in R to find what drives diabetes risk in 253,680 US adults."
+date: "2026-11-04"
+categories: [R, Bayesian Statistics, MCMC]
+image: "diabetes-bayesian.png"
+---
+
+## Overview
+
+Final project for **STAT3016**. Diabetes affects over 34 million Americans, and many more have
+prediabetes without knowing it. Using the CDC's 2015 BRFSS health survey (253,680 respondents,
+21 predictors), I asked two questions:
+
+1. Which health, lifestyle and demographic factors are most strongly associated with diabetes or
+   prediabetes?
+2. Are there distinct health and lifestyle profiles in the population, and how does diabetes
+   prevalence differ between them?
+
+## What I did
+
+- **Bayesian variable-selection logistic regression.** I gave each of 47 candidate predictors an
+  inclusion indicator and wrote a **Metropolis–Hastings within Gibbs** sampler from scratch:
+  Gibbs updates for the indicators and a joint random-walk MH step for the coefficients. I modelled
+  BMI as a cubic polynomial to capture a nonlinear effect.
+- **Bayesian latent class analysis.** I wrote a **Gibbs sampler** for a four-class model over 11
+  binary health and lifestyle indicators, with Dirichlet and Beta priors.
+- **Checking the models.** Trace plots, autocorrelation, effective sample sizes and posterior
+  predictive checks, plus a reduced model without the low-inclusion predictors.
+
+## Results
+
+- The strongest factors were poor self-rated health (about **7.3×** the odds of "excellent"
+  health), older age (about **6.9×** for ages 70–74 vs 18–24), high blood pressure (**1.95×**),
+  high cholesterol (**1.68×**) and BMI.
+- The BMI effect is **nonlinear**. Risk keeps rising with BMI, but the increase flattens at
+  high values:
+
+![](diabetes-bayesian.png){fig-alt="Estimated effect of BMI on the log-odds of diabetes, rising and flattening at high BMI"}
+
+- The LCA found **four population profiles** with diabetes prevalence from **5.6%** (the healthy,
+  active group) to **34.9%** (the group with multiple conditions). One group had healthy habits but
+  high blood pressure and cholesterol, and its prevalence (23.3%) was still twice that of a group
+  with a poorer diet.
+
+![](diabetes-bayesian-lca.png){fig-alt="Probability of each health condition across the four latent classes"}
+
+## Tech stack
+
+R (base-R MCMC, `MASS`, `coda`, `ggplot2`, `knitr`), Quarto, LaTeX
+
+## Links
+
+[Source code](https://github.com/noahnguyen0704/diabetes-bayesian-analysis) ·
+[Full report (PDF)](https://github.com/noahnguyen0704/diabetes-bayesian-analysis/blob/main/STAT3016-Final-Project.pdf)
