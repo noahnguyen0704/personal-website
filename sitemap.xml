@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://noahnguyen0704.github.io/personal-website/index.html</loc>
-    <lastmod>2026-12-20T00:40:47.854Z</lastmod>
+    <loc>https://noahnguyen0704.github.io/personal-website/education.html</loc>
+    <lastmod>2026-12-20T00:35:06.417Z</lastmod>
   </url>
   <url>
-    <loc>https://noahnguyen0704.github.io/personal-website/projects.html</loc>
-    <lastmod>2026-12-20T00:40:47.854Z</lastmod>
+    <loc>https://noahnguyen0704.github.io/personal-website/index.html</loc>
+    <lastmod>2026-12-19T13:01:22.064Z</lastmod>
   </url>
   <url>
     <loc>https://noahnguyen0704.github.io/personal-website/projects/diabetes-bayesian.html</loc>
-    <lastmod>2026-12-20T01:15:07.089Z</lastmod>
+    <lastmod>2026-12-23T07:25:46.752Z</lastmod>
   </url>
   <url>
     <loc>https://noahnguyen0704.github.io/personal-website/projects/personal-website.html</loc>
-    <lastmod>2026-12-20T00:40:47.855Z</lastmod>
-  </url>
-  <url>
-    <loc>https://noahnguyen0704.github.io/personal-website/projects/ml-classifier.html</loc>
-    <lastmod>2026-12-20T00:40:47.855Z</lastmod>
+    <lastmod>2026-12-19T10:23:31.860Z</lastmod>
   </url>
   <url>
     <loc>https://noahnguyen0704.github.io/personal-website/projects/data-dashboard.html</loc>
-    <lastmod>2026-12-20T00:40:47.854Z</lastmod>
+    <lastmod>2026-12-19T10:23:31.860Z</lastmod>
+  </url>
+  <url>
+    <loc>https://noahnguyen0704.github.io/personal-website/projects/ml-classifier.html</loc>
+    <lastmod>2026-12-19T10:23:31.860Z</lastmod>
+  </url>
+  <url>
+    <loc>https://noahnguyen0704.github.io/personal-website/projects.html</loc>
+    <lastmod>2026-12-19T10:23:31.860Z</lastmod>
   </url>
   <url>
     <loc>https://noahnguyen0704.github.io/personal-website/experience.html</loc>
-    <lastmod>2026-12-20T00:40:47.854Z</lastmod>
-  </url>
-  <url>
-    <loc>https://noahnguyen0704.github.io/personal-website/education.html</loc>
-    <lastmod>2026-12-20T00:40:47.854Z</lastmod>
+    <lastmod>2026-12-19T10:23:31.860Z</lastmod>
   </url>
 </urlset>
